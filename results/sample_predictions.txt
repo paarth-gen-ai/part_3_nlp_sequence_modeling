@@ -1,0 +1,30 @@
+Text: need information payment process ticket number please respond soon possible
+Actual Label: neutral
+
+Text: need information payment process
+Actual Label: neutral
+
+Text: refund process fast convenient appreciate quick response
+Actual Label: positive
+
+Text: refund still pending experience frustrating ticket number
+Actual Label: negative
+
+Text: please tell update account details
+Actual Label: neutral
+
+Text: need help finding invoice last order please respond soon possible
+Actual Label: neutral
+
+Text: satisfied plan would recommend others ticket number
+Actual Label: positive
+
+Text: want understand warranty terms product
+Actual Label: neutral
+
+Text: need help finding invoice last order
+Actual Label: neutral
+
+Text: refund still pending experience frustrating
+Actual Label: negative
+
